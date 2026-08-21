@@ -1,0 +1,373 @@
+{
+  "places": [
+    {
+      "types": [
+        "restaurant",
+        "moroccan_restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "location": {
+        "latitude": 33.589886,
+        "longitude": -7.603869
+      },
+      "regularOpeningHours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 12,
+              "minute": 0
+            },
+            "close": {
+              "day": 0,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 12,
+              "minute": 0
+            },
+            "close": {
+              "day": 1,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 12,
+              "minute": 0
+            },
+            "close": {
+              "day": 2,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 12,
+              "minute": 0
+            },
+            "close": {
+              "day": 3,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 12,
+              "minute": 0
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 12,
+              "minute": 0
+            },
+            "close": {
+              "day": 5,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 12,
+              "minute": 0
+            },
+            "close": {
+              "day": 6,
+              "hour": 23,
+              "minute": 0
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 12:00 PM – 11:00 PM",
+          "Tuesday: 12:00 PM – 11:00 PM",
+          "Wednesday: 12:00 PM – 11:00 PM",
+          "Thursday: 12:00 PM – 11:00 PM",
+          "Friday: 12:00 PM – 11:00 PM",
+          "Saturday: 12:00 PM – 11:00 PM",
+          "Sunday: 12:00 PM – 11:00 PM"
+        ],
+        "nextOpenTime": "2026-08-21T11:00:00Z"
+      },
+      "displayName": {
+        "text": "La Sqala",
+        "languageCode": "fr"
+      },
+      "primaryType": "moroccan_restaurant"
+    },
+    {
+      "types": [
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "location": {
+        "latitude": 33.594514,
+        "longitude": -7.620146
+      },
+      "regularOpeningHours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 8,
+              "minute": 0
+            },
+            "close": {
+              "day": 0,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 1,
+              "hour": 8,
+              "minute": 0
+            },
+            "close": {
+              "day": 1,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 2,
+              "hour": 8,
+              "minute": 0
+            },
+            "close": {
+              "day": 2,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 3,
+              "hour": 8,
+              "minute": 0
+            },
+            "close": {
+              "day": 3,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 4,
+              "hour": 8,
+              "minute": 0
+            },
+            "close": {
+              "day": 4,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 5,
+              "hour": 8,
+              "minute": 0
+            },
+            "close": {
+              "day": 5,
+              "hour": 23,
+              "minute": 0
+            }
+          },
+          {
+            "open": {
+              "day": 6,
+              "hour": 8,
+              "minute": 0
+            },
+            "close": {
+              "day": 6,
+              "hour": 23,
+              "minute": 0
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 8:00 AM – 11:00 PM",
+          "Tuesday: 8:00 AM – 11:00 PM",
+          "Wednesday: 8:00 AM – 11:00 PM",
+          "Thursday: 8:00 AM – 11:00 PM",
+          "Friday: 8:00 AM – 11:00 PM",
+          "Saturday: 8:00 AM – 11:00 PM",
+          "Sunday: 8:00 AM – 11:00 PM"
+        ],
+        "nextOpenTime": "2026-08-21T07:00:00Z"
+      },
+      "displayName": {
+        "text": "Rick's Café",
+        "languageCode": "en"
+      },
+      "primaryType": "restaurant"
+    },
+    {
+      "types": [
+        "cafe",
+        "bakery",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "location": {
+        "latitude": 33.592778,
+        "longitude": -7.629821
+      },
+      "regularOpeningHours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 7,
+              "minute": 0
+            },
+            "close": {
+              "day": 0,
+              "hour": 22,
+              "minute": 0
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 7:00 AM – 10:00 PM",
+          "Tuesday: 7:00 AM – 10:00 PM",
+          "Wednesday: 7:00 AM – 10:00 PM",
+          "Thursday: 7:00 AM – 10:00 PM",
+          "Friday: 7:00 AM – 10:00 PM",
+          "Saturday: 7:00 AM – 10:00 PM",
+          "Sunday: 7:00 AM – 10:00 PM"
+        ],
+        "nextOpenTime": "2026-08-21T06:00:00Z"
+      },
+      "displayName": {
+        "text": "Café de France",
+        "languageCode": "fr"
+      },
+      "primaryType": "cafe"
+    },
+    {
+      "types": [
+        "restaurant",
+        "italian_restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "location": {
+        "latitude": 33.589215,
+        "longitude": -7.631421
+      },
+      "regularOpeningHours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 12,
+              "minute": 0
+            },
+            "close": {
+              "day": 0,
+              "hour": 23,
+              "minute": 30
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 12:00 PM – 11:30 PM",
+          "Tuesday: 12:00 PM – 11:30 PM",
+          "Wednesday: 12:00 PM – 11:30 PM",
+          "Thursday: 12:00 PM – 11:30 PM",
+          "Friday: 12:00 PM – 11:30 PM",
+          "Saturday: 12:00 PM – 11:30 PM",
+          "Sunday: 12:00 PM – 11:30 PM"
+        ],
+        "nextOpenTime": "2026-08-21T11:00:00Z"
+      },
+      "displayName": {
+        "text": "Iloli",
+        "languageCode": "fr"
+      },
+      "primaryType": "italian_restaurant"
+    },
+    {
+      "types": [
+        "fast_food_restaurant",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ],
+      "location": {
+        "latitude": 33.586942,
+        "longitude": -7.616238
+      },
+      "regularOpeningHours": {
+        "openNow": false,
+        "periods": [
+          {
+            "open": {
+              "day": 0,
+              "hour": 10,
+              "minute": 0
+            },
+            "close": {
+              "day": 0,
+              "hour": 1,
+              "minute": 0
+            }
+          }
+        ],
+        "weekdayDescriptions": [
+          "Monday: 10:00 AM – 1:00 AM",
+          "Tuesday: 10:00 AM – 1:00 AM",
+          "Wednesday: 10:00 AM – 1:00 AM",
+          "Thursday: 10:00 AM – 1:00 AM",
+          "Friday: 10:00 AM – 1:00 AM",
+          "Saturday: 10:00 AM – 1:00 AM",
+          "Sunday: 10:00 AM – 1:00 AM"
+        ],
+        "nextOpenTime": "2026-08-21T09:00:00Z"
+      },
+      "displayName": {
+        "text": "McDonald's Casablanca",
+        "languageCode": "en"
+      },
+      "primaryType": "fast_food_restaurant"
+    }
+  ]
+}

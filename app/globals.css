@@ -1,5 +1,15 @@
 @import "tailwindcss";
 
+/* Leaflet + Tailwind fix */
+.leaflet-container img {
+  max-width: none !important;
+}
+
+.leaflet-container .leaflet-tile {
+  width: 256px !important;
+  height: 256px !important;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
